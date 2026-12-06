@@ -15,7 +15,7 @@ const PORTFOLIO_DATA = {
     },
     {
       label: "C",
-      items: ["Data structures (intermediate)", "Processes", "Custom allocators", "GDB"],
+      items: ["Data structures (intermediate)", "Processes", "Custom allocators", "GDB and debugging"],
     },
     {
       label: "EE tooling",
