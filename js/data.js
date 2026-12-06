@@ -60,7 +60,7 @@ const PORTFOLIO_DATA = {
     {
       title: "ashx",
       lang: "C",
-      desc: "A hobby linux shell. My first big C project. Its not done yet.",
+      desc: "A hobby linux shell. My first big C project. It's not done yet.",
       repo: "https://github.com/Sameer-521/ashx",
     },
   ],
