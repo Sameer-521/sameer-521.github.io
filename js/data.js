@@ -65,6 +65,15 @@ const PORTFOLIO_DATA = {
     },
   ],
 
+  go: [
+    {
+      title: "expense-tracker-tui",
+      lang: "Go",
+      desc: "A terminal expense tracker I'm building to learn idiomatic Go: Huh forms, Lipgloss, SQLite.",
+      repo: "https://github.com/Sameer-521/expense-tracker-tui",
+    },
+  ],
+
   circuits: [
     {
       title: "my_circuits",

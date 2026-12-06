@@ -115,6 +115,7 @@
 
   fill("py-grid", DATA.python, projectCard);
   fill("c-grid", DATA.c, projectCard);
+  fill("go-grid", DATA.go, projectCard);
   fill("circuits-grid", DATA.circuits, circuitCard);
   fill("skills", DATA.skills, skillGroup);
 })();
