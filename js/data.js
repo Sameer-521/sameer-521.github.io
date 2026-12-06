@@ -25,16 +25,16 @@ const PORTFOLIO_DATA = {
 
   python: [
     {
-      title: "system-monitor",
-      lang: "Python",
-      desc: "FastAPI server exposing system metrics, with alerting for common conditions.",
-      repo: "https://github.com/Sameer-521/system-monitor",
-    },
-    {
       title: "crun",
       lang: "Python",
       desc: "Compile and run a C file in one command, like `go run` but for C. Tracks header dependencies, compiles in parallel, and only rebuilds what changed.",
       repo: "https://github.com/Sameer-521/utils/tree/main/crun",
+    },
+    {
+      title: "system-monitor",
+      lang: "Python",
+      desc: "FastAPI server exposing system metrics, with alerting for common conditions.",
+      repo: "https://github.com/Sameer-521/system-monitor",
     },
     {
       title: "library-mgmt-system-API",
@@ -52,16 +52,16 @@ const PORTFOLIO_DATA = {
 
   c: [
     {
-      title: "K.N-King-Projects-Solutions",
-      lang: "C",
-      desc: 'Solutions to the programming projects in "C Programming: A Modern Approach" (2nd ed.) by K. N. King.',
-      repo: "https://github.com/Sameer-521/K.N-King-Projects-Solutions",
-    },
-    {
       title: "ashx",
       lang: "C",
       desc: "A hobby linux shell. My first big C project. It's not done yet.",
       repo: "https://github.com/Sameer-521/ashx",
+    },
+    {
+      title: "K.N-King-Projects-Solutions",
+      lang: "C",
+      desc: 'Solutions to the programming projects in "C Programming: A Modern Approach" (2nd ed.) by K. N. King.',
+      repo: "https://github.com/Sameer-521/K.N-King-Projects-Solutions",
     },
   ],
 
