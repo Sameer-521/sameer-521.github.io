@@ -100,6 +100,9 @@
   font-size: var(--fs-lg);
   margin-bottom: var(--space-3);
 }
+.hero-tagline s {
+  font-size: 0.75em;
+}
 .hero-fact {
   color: var(--color-text-muted);
   margin-bottom: var(--space-5);
