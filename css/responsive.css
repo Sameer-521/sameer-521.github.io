@@ -1,5 +1,11 @@
 /* responsive.css — tablet/mobile media queries */
 
+@media (max-width: 1000px) {
+  .hero-tagline {
+    font-size: 0.9rem;
+  }
+}
+
 @media (max-width: 860px) {
   .hero {
     grid-template-columns: 1fr;
